@@ -1,0 +1,62 @@
+[
+  {
+    "input": "Test/cases_matrix.lua",
+    "output": "Samples/sample_matrix.lua",
+    "seed": 2263966848,
+    "bytes": 103505
+  },
+  {
+    "input": "Test/cases_generators.lua",
+    "output": "Samples/sample_generators.lua",
+    "seed": 2880724678,
+    "bytes": 103218
+  },
+  {
+    "input": "Test/cases_graphs_dfs.lua",
+    "output": "Samples/sample_graphs_dfs.lua",
+    "seed": 890148464,
+    "bytes": 102853
+  },
+  {
+    "input": "Test/cases_operators.lua",
+    "output": "Samples/sample_operators.lua",
+    "seed": 3737450439,
+    "bytes": 103268
+  },
+  {
+    "input": "Test/cases_multivalue.lua",
+    "output": "Samples/sample_multivalue.lua",
+    "seed": 71093434,
+    "bytes": 103241
+  },
+  {
+    "input": "Test/cases_memo.lua",
+    "output": "Samples/sample_memo.lua",
+    "seed": 319235492,
+    "bytes": 102374
+  },
+  {
+    "input": "Test/cases_iteration.lua",
+    "output": "Samples/sample_iteration.lua",
+    "seed": 299715192,
+    "bytes": 103634
+  },
+  {
+    "input": "Test/cases_lru.lua",
+    "output": "Samples/sample_lru.lua",
+    "seed": 848588115,
+    "bytes": 103060
+  },
+  {
+    "input": "Test/cases_queues.lua",
+    "output": "Samples/sample_queues.lua",
+    "seed": 2528770431,
+    "bytes": 102510
+  },
+  {
+    "input": "Test/cases_escapes.lua",
+    "output": "Samples/sample_escapes.lua",
+    "seed": 3309749541,
+    "bytes": 102396
+  }
+]
