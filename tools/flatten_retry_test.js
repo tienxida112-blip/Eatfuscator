@@ -1,0 +1,16 @@
+"use strict";
+const assert=require('assert'),fs=require('fs'),path=require('path');
+const {obfuscate}=require('../src/Core/obfuscate');
+const wrap=require('../src/Envelope/wrap');
+const luau=require('../src/Toolchain/luaucli');
+const source=fs.readFileSync(path.join(__dirname,'../Test/cases_graphs_dfs.lua'),'utf8');
+const seed=1942200876;
+const original=luau.run(source,{timeout:30000});assert.strictEqual(original.status,0,original.stderr);
+const artifact=obfuscate(source,{seed,bulk:false});
+assert(/==nil then break end/.test(wrap.loaderText()),'flattening was not applied');
+const protectedRun=luau.run(artifact,{timeout:30000});
+assert.strictEqual(protectedRun.status,0,protectedRun.stderr);
+assert.strictEqual(protectedRun.stdout,original.stdout);
+const replay=obfuscate(source,{seed,bulk:false});
+assert.strictEqual(replay,artifact,'retries must be deterministic for a fixed seed');
+console.log('flatten retry: formerly failing seed builds with flattening, matches output, and replays identically');

@@ -1,0 +1,62 @@
+[
+  {
+    "input": "Test/cases_upvalues.lua",
+    "output": "Samples/sample_upvalues.lua",
+    "seed": 2421694400,
+    "bytes": 102460
+  },
+  {
+    "input": "Test/cases_varargs.lua",
+    "output": "Samples/sample_varargs.lua",
+    "seed": 4111104347,
+    "bytes": 103465
+  },
+  {
+    "input": "Test/cases_words.lua",
+    "output": "Samples/sample_words.lua",
+    "seed": 1475360435,
+    "bytes": 103225
+  },
+  {
+    "input": "Test/cases_generators.lua",
+    "output": "Samples/sample_generators.lua",
+    "seed": 1441006414,
+    "bytes": 101636
+  },
+  {
+    "input": "Test/cases_operators.lua",
+    "output": "Samples/sample_operators.lua",
+    "seed": 2984816849,
+    "bytes": 103736
+  },
+  {
+    "input": "Test/cases_strings.lua",
+    "output": "Samples/sample_strings.lua",
+    "seed": 2112033920,
+    "bytes": 103023
+  },
+  {
+    "input": "Test/cases_json.lua",
+    "output": "Samples/sample_json.lua",
+    "seed": 3285584944,
+    "bytes": 101262
+  },
+  {
+    "input": "Test/cases_metatables.lua",
+    "output": "Samples/sample_metatables.lua",
+    "seed": 3231194783,
+    "bytes": 104216
+  },
+  {
+    "input": "Test/cases_queues.lua",
+    "output": "Samples/sample_queues.lua",
+    "seed": 1420722925,
+    "bytes": 103821
+  },
+  {
+    "input": "Test/cases_bits.lua",
+    "output": "Samples/sample_bits.lua",
+    "seed": 545377753,
+    "bytes": 101185
+  }
+]
