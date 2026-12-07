@@ -1,6 +1,6 @@
 # 0.56.3
 
-```
+```diff
 + [ Added ] Seeded opcode tables, shuffled prototype selection, and opcode-table consistency checks
 + [ Added ] Branch-offset sealing, opcode-alias checks, and resident-instruction integrity checks
 + [ Added ] Regression tests for VM behavior, malformed images, compression, CLI validation, and host checks
