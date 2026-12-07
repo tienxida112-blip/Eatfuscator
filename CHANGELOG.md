@@ -1,26 +1,22 @@
-## 0.56.3
+# 0.56.3
 
-### Added
-- Seeded opcode tables, shuffled prototype selection, and opcode-table consistency checks.
-- Branch-offset sealing, opcode-alias checks, and resident-instruction integrity checks.
-- Regression coverage for VM behavior, malformed images, compression, CLI validation, and host checks.
-- Compressed and uncompressed VM samples.
+```
++ [ Added ] Seeded opcode tables, shuffled prototype selection, and opcode-table consistency checks
++ [ Added ] Branch-offset sealing, opcode-alias checks, and resident-instruction integrity checks
++ [ Added ] Regression tests for VM behavior, malformed images, compression, CLI validation, and host checks
++ [ Added ] Compressed and uncompressed VM samples
++ [ Changed ] All obfuscated output now uses the VM, with compression enabled by default and optional `--no-compress`
++ [ Changed ] Higher-effort DEFLATE compression with zlib size fallback, preserving the existing runtime format
++ [ Changed ] Optimized instruction encoding and resident integrity calculations to reduce output size and redundant work
++ [ Changed ] Dispatch rewriting now validates branch keys and preserves operand setup
+- [ Removed ] Artificial output padding, virtualization toggle, and source-only fallback
++ [ Fixed ] Assignment evaluation order and numeric-literal parsing in supported cases
++ [ Fixed ] Guard return handling for function-specific opcode tables
++ [ Fixed ] Missing Roblox test shim now fails explicitly; malformed CLI arguments are rejected
+```
+Compression is packaging, not a protection layer. Client-side checks can still be traced or bypassed through coordinated modification.
 
-### Changed
-- All obfuscated output uses the VM. Compression remains enabled by default and can be disabled with `--no-compress`.
-- Higher-effort DEFLATE compression with a zlib size fallback; the existing runtime format is unchanged.
-- Forge instruction encoding and resident integrity calculations reduce output size and redundant work.
-- Dispatch rewriting validates branch keys and preserves operand setup.
-- Removed artificial output padding and the virtualization toggle and source-only fallback.
-
-### Fixed
-- Assignment evaluation order and numeric-literal parsing in supported cases.
-- Guard return handling for function-specific opcode tables.
-- Missing Roblox test shim now fails explicitly; malformed CLI arguments are rejected.
-
-### Notes
-- Compression is packaging, not a protection layer. Client-side checks can be traced or bypassed by coordinated modification.
-- Nested virtualization is experimental, programmatic-only, and can be very slow. The default uses one VM layer.
+Nested virtualization is experimental, programmatic-only, and can be very slow. The default configuration uses a single VM layer.
 
 ## 0.56.0
 
