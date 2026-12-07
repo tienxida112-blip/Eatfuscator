@@ -1,0 +1,162 @@
+[
+  {
+    "input": "Test/cases_metatables.lua",
+    "seed": 2562546247,
+    "outputs": [
+      {
+        "path": "Samples/Compressed/sample_metatables.lua",
+        "compression": true,
+        "bytes": 51014
+      },
+      {
+        "path": "Samples/Uncompressed/sample_metatables.lua",
+        "compression": false,
+        "bytes": 92712
+      }
+    ]
+  },
+  {
+    "input": "Test/cases_escapes.lua",
+    "seed": 1973490042,
+    "outputs": [
+      {
+        "path": "Samples/Compressed/sample_escapes.lua",
+        "compression": true,
+        "bytes": 42701
+      },
+      {
+        "path": "Samples/Uncompressed/sample_escapes.lua",
+        "compression": false,
+        "bytes": 82859
+      }
+    ]
+  },
+  {
+    "input": "Test/cases_coroutines.lua",
+    "seed": 2841682762,
+    "outputs": [
+      {
+        "path": "Samples/Compressed/sample_coroutines.lua",
+        "compression": true,
+        "bytes": 45695
+      },
+      {
+        "path": "Samples/Uncompressed/sample_coroutines.lua",
+        "compression": false,
+        "bytes": 86516
+      }
+    ]
+  },
+  {
+    "input": "Test/cases_primes.lua",
+    "seed": 3212827956,
+    "outputs": [
+      {
+        "path": "Samples/Compressed/sample_primes.lua",
+        "compression": true,
+        "bytes": 50195
+      },
+      {
+        "path": "Samples/Uncompressed/sample_primes.lua",
+        "compression": false,
+        "bytes": 92396
+      }
+    ]
+  },
+  {
+    "input": "Test/cases_bits.lua",
+    "seed": 1117106681,
+    "outputs": [
+      {
+        "path": "Samples/Compressed/sample_bits.lua",
+        "compression": true,
+        "bytes": 54001
+      },
+      {
+        "path": "Samples/Uncompressed/sample_bits.lua",
+        "compression": false,
+        "bytes": 96618
+      }
+    ]
+  },
+  {
+    "input": "Test/cases_bigint.lua",
+    "seed": 2640007923,
+    "outputs": [
+      {
+        "path": "Samples/Compressed/sample_bigint.lua",
+        "compression": true,
+        "bytes": 54265
+      },
+      {
+        "path": "Samples/Uncompressed/sample_bigint.lua",
+        "compression": false,
+        "bytes": 97005
+      }
+    ]
+  },
+  {
+    "input": "Test/cases_operators.lua",
+    "seed": 64850693,
+    "outputs": [
+      {
+        "path": "Samples/Compressed/sample_operators.lua",
+        "compression": true,
+        "bytes": 50102
+      },
+      {
+        "path": "Samples/Uncompressed/sample_operators.lua",
+        "compression": false,
+        "bytes": 92579
+      }
+    ]
+  },
+  {
+    "input": "Test/cases_tables.lua",
+    "seed": 1810769697,
+    "outputs": [
+      {
+        "path": "Samples/Compressed/sample_tables.lua",
+        "compression": true,
+        "bytes": 48097
+      },
+      {
+        "path": "Samples/Uncompressed/sample_tables.lua",
+        "compression": false,
+        "bytes": 89493
+      }
+    ]
+  },
+  {
+    "input": "Test/cases_queues.lua",
+    "seed": 1761430542,
+    "outputs": [
+      {
+        "path": "Samples/Compressed/sample_queues.lua",
+        "compression": true,
+        "bytes": 52017
+      },
+      {
+        "path": "Samples/Uncompressed/sample_queues.lua",
+        "compression": false,
+        "bytes": 94036
+      }
+    ]
+  },
+  {
+    "input": "Test/cases_strings.lua",
+    "seed": 2998351182,
+    "outputs": [
+      {
+        "path": "Samples/Compressed/sample_strings.lua",
+        "compression": true,
+        "bytes": 47593
+      },
+      {
+        "path": "Samples/Uncompressed/sample_strings.lua",
+        "compression": false,
+        "bytes": 88644
+      }
+    ]
+  }
+]
