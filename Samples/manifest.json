@@ -1,0 +1,162 @@
+[
+  {
+    "input": "tools/fixtures/cases/numbers_deep.lua",
+    "seed": 659365453,
+    "outputs": [
+      {
+        "path": "Samples/Compressed/sample_numbers_deep.lua",
+        "compression": true,
+        "bytes": 56937
+      },
+      {
+        "path": "Samples/Uncompressed/sample_numbers_deep.lua",
+        "compression": false,
+        "bytes": 100958
+      }
+    ]
+  },
+  {
+    "input": "tools/fixtures/cases/generators.lua",
+    "seed": 2619285269,
+    "outputs": [
+      {
+        "path": "Samples/Compressed/sample_generators.lua",
+        "compression": true,
+        "bytes": 61302
+      },
+      {
+        "path": "Samples/Uncompressed/sample_generators.lua",
+        "compression": false,
+        "bytes": 105824
+      }
+    ]
+  },
+  {
+    "input": "tools/fixtures/cases/errors.lua",
+    "seed": 1141486437,
+    "outputs": [
+      {
+        "path": "Samples/Compressed/sample_errors.lua",
+        "compression": true,
+        "bytes": 55740
+      },
+      {
+        "path": "Samples/Uncompressed/sample_errors.lua",
+        "compression": false,
+        "bytes": 99165
+      }
+    ]
+  },
+  {
+    "input": "tools/fixtures/cases/varargs.lua",
+    "seed": 3157547880,
+    "outputs": [
+      {
+        "path": "Samples/Compressed/sample_varargs.lua",
+        "compression": true,
+        "bytes": 52924
+      },
+      {
+        "path": "Samples/Uncompressed/sample_varargs.lua",
+        "compression": false,
+        "bytes": 95701
+      }
+    ]
+  },
+  {
+    "input": "tools/fixtures/cases/mathlib.lua",
+    "seed": 676078937,
+    "outputs": [
+      {
+        "path": "Samples/Compressed/sample_mathlib.lua",
+        "compression": true,
+        "bytes": 52692
+      },
+      {
+        "path": "Samples/Uncompressed/sample_mathlib.lua",
+        "compression": false,
+        "bytes": 95617
+      }
+    ]
+  },
+  {
+    "input": "tools/fixtures/cases/words.lua",
+    "seed": 4055078762,
+    "outputs": [
+      {
+        "path": "Samples/Compressed/sample_words.lua",
+        "compression": true,
+        "bytes": 52819
+      },
+      {
+        "path": "Samples/Uncompressed/sample_words.lua",
+        "compression": false,
+        "bytes": 95858
+      }
+    ]
+  },
+  {
+    "input": "tools/fixtures/cases/aliasing.lua",
+    "seed": 3731128729,
+    "outputs": [
+      {
+        "path": "Samples/Compressed/sample_aliasing.lua",
+        "compression": true,
+        "bytes": 54087
+      },
+      {
+        "path": "Samples/Uncompressed/sample_aliasing.lua",
+        "compression": false,
+        "bytes": 97537
+      }
+    ]
+  },
+  {
+    "input": "tools/fixtures/cases/sets.lua",
+    "seed": 3807313849,
+    "outputs": [
+      {
+        "path": "Samples/Compressed/sample_sets.lua",
+        "compression": true,
+        "bytes": 59229
+      },
+      {
+        "path": "Samples/Uncompressed/sample_sets.lua",
+        "compression": false,
+        "bytes": 103158
+      }
+    ]
+  },
+  {
+    "input": "tools/fixtures/cases/state_machine.lua",
+    "seed": 1931449160,
+    "outputs": [
+      {
+        "path": "Samples/Compressed/sample_state_machine.lua",
+        "compression": true,
+        "bytes": 64932
+      },
+      {
+        "path": "Samples/Uncompressed/sample_state_machine.lua",
+        "compression": false,
+        "bytes": 110526
+      }
+    ]
+  },
+  {
+    "input": "tools/fixtures/cases/queues.lua",
+    "seed": 2892575654,
+    "outputs": [
+      {
+        "path": "Samples/Compressed/sample_queues.lua",
+        "compression": true,
+        "bytes": 59775
+      },
+      {
+        "path": "Samples/Uncompressed/sample_queues.lua",
+        "compression": false,
+        "bytes": 103817
+      }
+    ]
+  }
+]
