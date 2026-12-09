@@ -1,0 +1,122 @@
+[
+  {
+    "file": "aes128.lua",
+    "input": "Tests/NoMacro/aes128.lua",
+    "output": "Samples/NoMacro/aes128.lua",
+    "seed": 3018750825,
+    "macroUsed": [],
+    "config": {
+      "seed": 3018750825,
+      "compression": true
+    },
+    "bytes": 105437,
+    "sourceSha256": "aeb832effd3ec81d873653404b317fe7073b8638b1daa272d5b0af3823230eb3",
+    "outputSha256": "b377d0f02004cf4e3886d1525206066bbbc400991b4dd9dd0924d2f7ea159621",
+    "validation": "Luau compile; runtime not checked by sample generator"
+  },
+  {
+    "file": "bignum.lua",
+    "input": "Tests/NoMacro/bignum.lua",
+    "output": "Samples/NoMacro/bignum.lua",
+    "seed": 2545768274,
+    "macroUsed": [],
+    "config": {
+      "seed": 2545768274,
+      "compression": true
+    },
+    "bytes": 110628,
+    "sourceSha256": "3dc9c0ed453c07f084d14f077c412fe7303de4818152961e8a76b983a885ab3b",
+    "outputSha256": "86773791b7128f00e5dac6490a60fab6d391dd3533e297d00c237e272d89f286",
+    "validation": "Luau compile; runtime not checked by sample generator"
+  },
+  {
+    "file": "bytecode_vm.lua",
+    "input": "Tests/NoMacro/bytecode_vm.lua",
+    "output": "Samples/NoMacro/bytecode_vm.lua",
+    "seed": 3834993028,
+    "macroUsed": [],
+    "config": {
+      "seed": 3834993028,
+      "compression": true
+    },
+    "bytes": 96671,
+    "sourceSha256": "f711ee896b0e8180ea62960695797520786824cc9e2492214705065180aab1dc",
+    "outputSha256": "7e95e77b78f312d879c8c7efeaffebb7bcb92640333ef7810907490627560c54",
+    "validation": "Luau compile; runtime not checked by sample generator"
+  },
+  {
+    "file": "fft.lua",
+    "input": "Tests/NoMacro/fft.lua",
+    "output": "Samples/NoMacro/fft.lua",
+    "seed": 3148102585,
+    "macroUsed": [],
+    "config": {
+      "seed": 3148102585,
+      "compression": true
+    },
+    "bytes": 77243,
+    "sourceSha256": "b2a41bdf4b90fa54c5b86b30f114f43943c3db423e1e91b114a94bbfd3279bf9",
+    "outputSha256": "ea2892490331e73a48335ddfabafee6da0c8ea6414b58d3fa813f550c570a1ad",
+    "validation": "Luau compile; runtime not checked by sample generator"
+  },
+  {
+    "file": "graphs.lua",
+    "input": "Tests/NoMacro/graphs.lua",
+    "output": "Samples/NoMacro/graphs.lua",
+    "seed": 2911170641,
+    "macroUsed": [],
+    "config": {
+      "seed": 2911170641,
+      "compression": true
+    },
+    "bytes": 94242,
+    "sourceSha256": "77171682556a552935ea70d9ab8cd79e74e92d5e358ca01ad71d59bb76cb4364",
+    "outputSha256": "b4ef1002c2dcee83fee9c39ce60f065130777d62cc249ac02d18d34d8cf32ec5",
+    "validation": "Luau compile; runtime not checked by sample generator"
+  },
+  {
+    "file": "life.lua",
+    "input": "Tests/NoMacro/life.lua",
+    "output": "Samples/NoMacro/life.lua",
+    "seed": 1616875787,
+    "macroUsed": [],
+    "config": {
+      "seed": 1616875787,
+      "compression": true
+    },
+    "bytes": 73242,
+    "sourceSha256": "9aaea06e9a5186579cb95df839da103d2de3dbb02ad7b0fb170ec2d0031f7fe2",
+    "outputSha256": "7d19a18fb33b44ed95170d7d86fe6c83ff0bc9ce0d3d072a0501366b7385fbe6",
+    "validation": "Luau compile; runtime not checked by sample generator"
+  },
+  {
+    "file": "sha.lua",
+    "input": "Tests/NoMacro/sha.lua",
+    "output": "Samples/NoMacro/sha.lua",
+    "seed": 1091174964,
+    "macroUsed": [],
+    "config": {
+      "seed": 1091174964,
+      "compression": true
+    },
+    "bytes": 126855,
+    "sourceSha256": "e4b7a0b18ab5a13f06e06bd599577b4fec6676aeedca55132fd8e7054b9deab0",
+    "outputSha256": "91191b657fcb6159c452a1b4192aa2a2a07b15a57f0e00abd5eb51ff9ea99fa1",
+    "validation": "Luau compile; runtime not checked by sample generator"
+  },
+  {
+    "file": "sha_inlined.lua",
+    "input": "Tests/NoMacro/sha_inlined.lua",
+    "output": "Samples/NoMacro/sha_inlined.lua",
+    "seed": 2825978823,
+    "macroUsed": [],
+    "config": {
+      "seed": 2825978823,
+      "compression": true
+    },
+    "bytes": 127296,
+    "sourceSha256": "567797f1cb3264c6163ba436e8e10d89415d5551ecdfc69eef5b7b9ed89884b9",
+    "outputSha256": "131e7a38d4b16a05c0d58514b3f6eac41f39b1567d7f7d683c176523c7b82730",
+    "validation": "Luau compile; runtime not checked by sample generator"
+  }
+]
